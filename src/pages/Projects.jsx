@@ -4,6 +4,8 @@ const projects = [
         title: "E-Shop Website",
         desc: "Full stack MERN app with payment integration, admin dashboard and authentication.",
         tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
+        projectLink: "https://e-shop-project-five.vercel.app/",
+        gitHub: "https://github.com/YOGESH-KANWAR",
     },
 
     {
@@ -11,6 +13,8 @@ const projects = [
         title: "Portfolio Website",
         desc: "Modern responsive portfolio with animations and clean UI.",
         tech: ["React", "Tailwind"],
+        projectLink: "https://portfolio-delta-nine-67edni782t.vercel.app/",
+        github: "https://github.com/YOGESH-KANWAR",
     },
 
 ];
@@ -63,14 +67,24 @@ export default function Projects() {
 
                         {/* Buttons */}
                         <div className="flex justify-between items-center">
-                            <button className="text-green-400 text-sm hover:underline">
+                            <a
+                                href={project.projectLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-green-400 text-sm hover:underline"
+                            >
                                 Live Demo →
-                            </button>
-                            <button className="text-gray-400 text-sm hover:text-white">
-                                GitHub →
-                            </button>
-                        </div>
+                            </a>
 
+                            <a
+                                href={project.github}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-gray-400 text-sm hover:text-white"
+                            >
+                                GitHub →
+                            </a>
+                        </div>
                     </div>
                 ))}
 
